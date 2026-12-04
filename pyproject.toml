@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "privascan-mx"
+version = "0.1.0"
+description = "Open-source scanner that checks websites for basic compliance with Mexico's personal data protection law (LFPDPPP)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["requests>=2.31", "beautifulsoup4>=4.12"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+privascan = "privascan.cli:main"
+
+[tool.setuptools]
+packages = ["privascan"]
