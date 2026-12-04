@@ -20,7 +20,7 @@ Most privacy scanners are built for GDPR or CCPA. PrivaScan MX focuses on Mexica
 ## Install
 
 ```bash
-git clone https://github.com/<your-user>/privascan-mx.git
+git clone https://github.com/<sqntii>/privascan-mx.git
 cd privascan-mx
 pip install -e .
 ```
